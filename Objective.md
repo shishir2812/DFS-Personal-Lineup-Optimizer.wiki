@@ -1,0 +1,1 @@
+The problem with Daily Fantasy Sports is that they give users a lot of choice to choose from when creating their fantasy team. This app aims to assist the user in refining their choice by helping them project good lineups by eliminating bad choices.  
